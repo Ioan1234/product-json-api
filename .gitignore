@@ -1,0 +1,29 @@
+# Environment Variables
+.env
+.env.local
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# Playwright
+playwright-report/
+test-results/
+
+# Next.js (Frontend)
+node_modules/
+.next/
+out/
+build/
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
